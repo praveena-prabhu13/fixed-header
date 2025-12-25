@@ -1,0 +1,18 @@
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #333;
+    color: #fff;
+    padding: 15px 20px;
+    text-align: center;
+    z-index: 1000;
+}
+
+/* ----- Page Content ----- */
+.content {
+    padding-top: 70px; /* Prevent content from hiding under header */
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
